@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aladdin 👋
 
-<!--
-**MirzaevAladdin/MirzaevAladdin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Junior Web Developer (Student in Japan)
 
-Here are some ideas to get you started:
+I am a student at a technical college in Japan, focusing on web development and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+- HTML / CSS / JavaScript
+- Basic React (learning)
+- Git / GitHub
+- UI Design Basics
+
+### 📂 Projects
+- Cafe Menu Website (HTML/CSS/JS)
+- City Information Website
+- Aladdin SkyLink (Drone delivery concept project)
+
+### 🎯 Goal
+To become a full-stack web developer and contribute to real-world products that improve people’s lives.
+
+### 📫 Contact
+GitHub: https://github.com/MirzaevAladdin
